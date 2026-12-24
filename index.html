@@ -119,6 +119,11 @@
     }
     .cell { padding: 2svh 3vw; }
     .cell { order: 0; }
+    /* 4 つのマスの中身を、十字の交点の方へほんの少し寄せる（左上・右上・左下・右下） */
+    .neko    { translate:  6px  12px; }
+    .kocon   { translate: -6px  12px; }
+    .kagu    { translate:  6px -12px; }
+    .kataoka { translate: -6px -12px; }
     .cell::before { display: none; }
     /* 十字の線：端までは引かない */
     .grid::before, .grid::after {

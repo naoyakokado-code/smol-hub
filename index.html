@@ -11,7 +11,7 @@
     --ink: #343033;
     --sub: #8a8688;
     --line: #d9d6d7;
-    --H: clamp(150px, 17vw, 230px);   /* ロゴの枠の高さ */
+    --H: clamp(120px, 13.6vw, 184px); /* ロゴの枠の高さ（PC は以前の 80%） */
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
   html, body { height: 100%; }
@@ -32,7 +32,7 @@
     padding: 6vh 4vw 0;
   }
   .grid {
-    width: min(1200px, 100%);
+    width: min(960px, 80%);           /* PC：枠と同じく 80% に縮めて中央へ寄せる */
     display: grid;
     grid-template-columns: repeat(4, minmax(0, 1fr));
     position: relative;
